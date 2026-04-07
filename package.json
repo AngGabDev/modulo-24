@@ -1,0 +1,19 @@
+{
+  "name": "aula-pactum-graphql",
+  "version": "1.0.0",
+  "description": "testes modulo 24 curso QA engineer EBAC",
+  "license": "ISC",
+  "author": "angelopires",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha ./test/**/*.test.js"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.5",
+    "pactum": "^3.9.1"
+  },
+  "dependencies": {
+    "pactum-matchers": "^1.2.0"
+  }
+}
